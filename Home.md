@@ -1,1 +1,1 @@
-Welcome to the CraftMash wiki!
+Welcome to the MashControl wiki!
